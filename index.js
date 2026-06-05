@@ -17,7 +17,7 @@ const basic = auth.basic({
     console.error('Client Error', e);
   });
 
-const port = process.env.PORT || 8888;
+const port = 8000;
 server.listen(port, () => {
   console.info(`Listening on ${port}`);
 });
